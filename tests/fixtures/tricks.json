@@ -1,0 +1,199 @@
+{
+ "data": [
+  {
+   "id": "trick_all_garages_and_the_trophy_little_boxes",
+   "kind": "trick",
+   "category": null,
+   "slug": "all-garages-and-the-trophy-little-boxes",
+   "name": "All garages and the trophy Little Boxes",
+   "summary": null,
+   "attrs": {
+    "about": "Every registered car needs its own place. Buying all eight garages also gives you the trophy Little Boxes.",
+    "chapter": 2,
+    "checked": "2026-12-23",
+    "note": "Parking a stolen car in a garage does not save it. Register it first.",
+    "pays": "No cash. Each of the eight garages holds one car, no matter what it costs.",
+    "requirements": [
+     "$200,000, or $160,000 with BuckMe Gold"
+    ],
+    "solo": true,
+    "steps": [
+     "Finish Daily Driver in chapter 2. You get the first garage for free and the Vice City Real Estate app.",
+     "Buy Mitchell Auto Center first. At $5,000 it is the cheapest.",
+     "Save $100,000 in Family Savings before you buy the dear ones. BuckMe Gold takes 20 percent off.",
+     "Buy the rest in the app."
+    ],
+    "still_works": "Yes, this is part of the normal game.",
+    "works": "working",
+    "works_on": "1.003.001"
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T03:37:22Z",
+   "updated_at": "2026-12-23T03:37:22Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "trick_bravado_banshee_in_the_showroom",
+   "kind": "trick",
+   "category": null,
+   "slug": "bravado-banshee-in-the-showroom",
+   "name": "Bravado Banshee in the showroom",
+   "summary": null,
+   "attrs": {
+    "about": "A blue Banshee with a white stripe stands in the Sunrise Premium Autos showroom in Southside, Vice City. Driving it out through the glass gives you the trophy Capital Offense.",
+    "checked": "2026-12-23",
+    "note": "The glass can damage the car. Randy pays more for a clean one, so repair it first.",
+    "pays": "The trophy Capital Offense, and Randy's price if you deliver the car.",
+    "repeatable": false,
+    "solo": true,
+    "steps": [
+     "Go to Sunrise Premium Autos at the north end of Southside.",
+     "Bring the Key Cloner from chapter 3, because the car has no key.",
+     "Get in the car and drive straight through the glass front.",
+     "Lose the police before you stop.",
+     "Deliver it to Randy without damage if his list asks for it."
+    ],
+    "still_works": "Yes, this is part of the normal game.",
+    "works": "working",
+    "works_on": "1.003.001"
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T03:37:22Z",
+   "updated_at": "2026-12-23T03:37:22Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "trick_buckingham_jubilee_on_starfish_island",
+   "kind": "trick",
+   "category": null,
+   "slug": "buckingham-jubilee-on-starfish-island",
+   "name": "Buckingham Jubilee on Starfish Island",
+   "summary": null,
+   "attrs": {
+    "about": "A Buckingham Jubilee is parked in the driveway of a mansion in the northwest of Starfish Island. Randy wants one for his wish list.",
+    "chapter": 3,
+    "checked": "2026-12-23",
+    "note": "The island has guards at the entrance. Two special versions exist, the Diamond Jubilee in Leaf Links and the Princess Jubilee in the Rialto Islands.",
+    "pays": "Randy's price for a wish list car.",
+    "requirements": [
+     "The Key Cloner from chapter 3"
+    ],
+    "solo": true,
+    "steps": [
+     "Get the Key Cloner in chapter 3.",
+     "Go to the northwest side of Starfish Island in Vice City.",
+     "Look for the mansion with the open driveway and scan the SUV to be sure.",
+     "Use the Key Cloner and leave at once.",
+     "Keep driving fast. The advanced tracker calls the police when you slow down.",
+     "Deliver it to Randy without damage."
+    ],
+    "still_works": "Yes, this is part of the normal game.",
+    "works": "working",
+    "works_on": "1.003.001"
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T03:37:22Z",
+   "updated_at": "2026-12-23T03:37:22Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "trick_bulletproof_gauntlet_in_ambrosia",
+   "kind": "trick",
+   "category": null,
+   "slug": "bulletproof-gauntlet-in-ambrosia",
+   "name": "Bulletproof Gauntlet in Ambrosia",
+   "summary": null,
+   "attrs": {
+    "about": "The Devil's Rope Gauntlet has windows that stop bullets. It stands inside the Final Chapter gang base in Ambrosia.",
+    "checked": "2026-12-23",
+    "note": "Do not take it to Randy, because he keeps it as a wish list car. Save before you change it. A full body kit can remove the protection. Explosions still destroy it.",
+    "pays": "A car that protects you in police chases. Registering it costs about $8,500.",
+    "repeatable": false,
+    "requirements": [
+     "A free garage slot"
+    ],
+    "solo": true,
+    "steps": [
+     "Go to Ambrosia in Kelly County and find the garage behind Big Joe's Car Wash.",
+     "Take out the guard on the east side quietly.",
+     "Climb to the roof and drop through the open skylight.",
+     "Get in the car and drive out through the gate. You do not need the Key Cloner.",
+     "Register it at a Pay 'n' Spray.",
+     "Keep the windows up. They open when you shoot from inside."
+    ],
+    "still_works": "Yes, this is part of the normal game. Players disagree about the tires. Tests show they can go flat.",
+    "works": "working",
+    "works_on": "1.003.001"
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T03:37:22Z",
+   "updated_at": "2026-12-23T03:37:22Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  }
+ ],
+ "meta": {
+  "total": 4,
+  "limit": 60,
+  "next_cursor": null
+ }
+}

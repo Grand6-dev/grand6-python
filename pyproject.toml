@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grand6"
+version = "1.0.0"
+description = "Typed Python client of the Grand6 API for GTA 6: safe codes, vehicles, weapons, places, cheats and news."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["gta6", "gta-6", "api", "client", "safe-codes"]
+
+[project.urls]
+Homepage = "https://developers.grand6.dev"
+Source = "https://github.com/Grand6-dev/grand6-python"
+Issues = "https://github.com/Grand6-dev/grand6-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+grand6 = ["py.typed"]
