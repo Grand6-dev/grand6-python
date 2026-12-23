@@ -52,7 +52,7 @@ def _seconds(header: Optional[str]) -> float:
 class Grand6:
     """Reads the Grand6 API.
 
-    Without a key you have 60 requests an hour for your IP address.
+    Without a key you have 30 requests an hour for your IP address.
 
     >>> grand6 = Grand6()
     >>> grand6.list("safes", q="laundry")["data"][0]["attrs"]["code"]  # doctest: +SKIP
