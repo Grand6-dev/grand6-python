@@ -7,7 +7,7 @@
 
 A typed Python client of the [Grand6 API](https://developers.grand6.dev): GTA 6 safe codes, vehicles, weapons, places, cheats and news.
 
-- Standard library only, Python 3.10 and newer
+- Standard library only, Python 3.11 and newer
 - Type hints for your editor
 - Pages through lists, waits and tries again after a 429
 

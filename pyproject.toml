@@ -9,7 +9,7 @@ description = "Typed Python client of the Grand6 API for GTA 6: safe codes, vehi
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = []
 keywords = ["gta6", "gta-6", "api", "client", "safe-codes"]
 
