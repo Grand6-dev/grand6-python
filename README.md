@@ -51,7 +51,7 @@ entry = grand6.get("weapons", "adb-fra")
 
 Errors raise `Grand6Error` with `status`, `code` and `retry_after`. A wait longer than `max_wait` (60 seconds) is not slept through, the error comes at once.
 
-Without a key you have 60 requests an hour for your IP address. [A free key](https://developers.grand6.dev/account/keys) gives you a limit of your own.
+Without a key you have 30 requests an hour for your IP address. [A free key](https://developers.grand6.dev/account/keys) gives you a limit of your own.
 
 ## Examples
 
